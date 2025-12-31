@@ -1,0 +1,26 @@
+gsap.from('h2',{
+    opacity:0,
+    x:100,
+    stagger:-1
+})
+
+gsap.to('.box',{
+    x:'1000px',
+    rotate:360,
+    background:'orange',
+    delay:5,
+    duration:1.5,
+    borderRadius:'50%',
+    repeat:-1,
+    yoyo:true
+})
+gsap.from('.box1',{
+    x:'1000px',
+    rotate:360,
+    background:'purple',
+    delay:5,
+    duration:1.5,
+    borderRadius:'50%',
+    repeat:-1,
+yoyo:true
+})
